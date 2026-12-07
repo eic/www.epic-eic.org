@@ -51,7 +51,7 @@ You may sign in using:
 - CERN
 - your BNL or SDCC account.
   
-If you use a BNL or SDCC account, multi-factor authentication (MFA) must already be [enabled](https://www.sdcc.bnl.gov/information/unified-multi-factor-authentication){:target="_blank"}.
+If you use a BNL or SDCC account, multi-factor authentication (MFA) must already be [enabled](https://docs.sdcc.bnl.gov/access/authentication/unified-mfa/){:target="_blank"}.
 
 ---
 
