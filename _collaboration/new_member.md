@@ -19,6 +19,8 @@ ePIC is a diverse, international effort to design, build, and operate a state-of
 👉 The [ePIC website](https://www.epic-eic.org/){:target="_blank"} is your hub for public documentation, group overviews, mailing lists, governance, and more. 
 This guide outlines the practical steps and resources to help you get started.
 
+If you encounter problems completing any of the steps below please summarize the issue and send a request for help to **collab-tools-request@lists.bnl.gov**. This email is monitored by BNL technical support and they will direct your request to the expert who is best suited to help.
+
 {{ site.hr }}
 #### First Steps
 
