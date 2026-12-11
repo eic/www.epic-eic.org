@@ -53,15 +53,8 @@ The ePIC Charter defines a set of five Standing Committees that are listed below
 * __Committee Members__ 
    * Carlos Munoz Camacho (chair)
    * Wouter Deconinck (vice-chair)
-   * Pietro Antonioli
-   * Friederike Bock
-   * Helen Caines
-   * Yulia Furletova
-   * Bedanga Mohanty
-   * Silvia Niccolai
-   * Marzia Rosati
+   * Eric Lancon (past chair)
    * Kenta Shigaki
-   * Peter Steinberg
 * __Election__ 7/26
 
 {{ site.hr }}
