@@ -171,9 +171,9 @@
   roles: [convener]
   teams: production, simulation
 
-- name: thomas_britton
-  full: Thomas Britton
-  email: tbritton@jlab.org
+- name: anil_panta
+  full: Anil Panta
+  email: panta@jlab.org
   roles: [convener]
   teams: production
 
