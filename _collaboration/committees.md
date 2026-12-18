@@ -61,10 +61,11 @@ The ePIC Charter defines a set of five Standing Committees that are listed below
 
 ##### Elections Committee  
 * __Mission Statement__: The Election Committee is responsible fors oliciting nominations for elected positions, organizing the voting process, and reporting the vote outcomes to the CC (and the Collaboration, as specified). The Election Committee can be called upon to assist the CC in other significant voting matters, such as modifications to the Charter and/or Policies.
-* Chair: Ken Barish <barish@ucr.edu> 
-* Vice-Chair: Sylvester Joosten <sjoosten@anl.gov>
+* Chair: Sylvester Joosten <sjoosten@anl.gov>
+* Vice-Chair: Lijuan Yuan <ruan@bnl.gov>
 * Members
-   * Helen Caines (outgoing chair)
+   * Ken Barish (outgoing chair)
+   * Helen Caines (Yale)
    * Domenico Elia (Bari)
    * Akshaya Vijay (Manitoba)
      
